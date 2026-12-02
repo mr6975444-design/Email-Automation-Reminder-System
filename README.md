@@ -1,5 +1,12 @@
 # Email Automation & Reminder System
 
+**Email Automation & Reminder System | Python, Streamlit, Pandas**
+
+- Developed a Python-based reminder automation system with an interactive Streamlit dashboard.
+- Implemented reminder scheduling, status tracking, and report generation.
+- **Live Demo:** https://email-automation-reminder-system-m5tfpn7yterx3okejwtyvy.streamlit.app/
+- **GitHub:** https://github.com/mr6975444-design/Email-Automation-Reminder-System
+
 ## Project Overview
 
 The Email Automation & Reminder System is a Python-based application that manages scheduled reminders, generates personalized email messages using templates, and maintains processing reports.
@@ -135,3 +142,8 @@ Through this project, I learned:
 ## Conclusion
 
 The Email Automation & Reminder System demonstrates how Python can automate reminder management, generate personalized messages, and maintain organized records through a structured application.
+
+## Project Links
+
+- **Live Dashboard:** [View Email Automation Dashboard](https://email-automation-reminder-system-m5tfpn7yterx3okejwtyvy.streamlit.app/)
+- **GitHub Repository:** [View Source Code](https://github.com/mr6975444-design/Email-Automation-Reminder-System)
