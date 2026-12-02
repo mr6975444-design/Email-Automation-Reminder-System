@@ -1,0 +1,13 @@
+Hello {{ name }},
+
+This is a friendly reminder.
+
+Subject: {{ subject }}
+
+Message:
+{{ message }}
+
+Scheduled Date: {{ scheduled_at }}
+
+Regards,
+Email Automation System

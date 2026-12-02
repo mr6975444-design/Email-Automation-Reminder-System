@@ -1,0 +1,29 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Keep the example environment file
+!.env.example
+
+# IDE files
+.vscode/
+
+# Operating system files
+.DS_Store
+
+# Logs
+logs/*.log
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
